@@ -1,0 +1,4 @@
+venv/git remote add origin https://github.com/peter-zx/IDfenxi.git
+__pycache__/
+*.pyc
+*.log

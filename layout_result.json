@@ -1,0 +1,105 @@
+{
+    "feasibility": true,
+    "items": {
+        "fridge": {
+            "center_x": 56613.3095,
+            "center_y": 36073.107,
+            "fridge_door_side": [
+                [
+                    55948.3095,
+                    35463.107
+                ],
+                [
+                    57278.3095,
+                    35463.107
+                ]
+            ],
+            "original_length": 1220.0,
+            "original_width": 1330.0,
+            "placed_height": 1220.0,
+            "placed_width": 1330.0,
+            "rotate_angle": 90,
+            "type": "fridge"
+        },
+        "overShelf-1": {
+            "center_x": 57728.3095,
+            "center_y": 37333.106,
+            "original_length": 600.0,
+            "original_width": 400.0,
+            "placed_height": 400.0,
+            "placed_width": 600.0,
+            "rotate_angle": 0,
+            "type": "overShelf"
+        },
+        "overShelf-2": {
+            "center_x": 56248.3095,
+            "center_y": 31483.107,
+            "original_length": 600.0,
+            "original_width": 400.0,
+            "placed_height": 400.0,
+            "placed_width": 600.0,
+            "rotate_angle": 0,
+            "type": "overShelf"
+        },
+        "overShelf-3": {
+            "center_x": 56248.3095,
+            "center_y": 31933.107,
+            "original_length": 600.0,
+            "original_width": 400.0,
+            "placed_height": 400.0,
+            "placed_width": 600.0,
+            "rotate_angle": 0,
+            "type": "overShelf"
+        },
+        "shelf-1": {
+            "center_x": 56448.3095,
+            "center_y": 30133.107,
+            "original_length": 1000.0,
+            "original_width": 400.0,
+            "placed_height": 400.0,
+            "placed_width": 1000.0,
+            "rotate_angle": 0,
+            "type": "shelf"
+        },
+        "shelf-2": {
+            "center_x": 56448.3095,
+            "center_y": 31033.107,
+            "original_length": 1000.0,
+            "original_width": 400.0,
+            "placed_height": 400.0,
+            "placed_width": 1000.0,
+            "rotate_angle": 0,
+            "type": "shelf"
+        },
+        "shelf-3": {
+            "center_x": 56448.3095,
+            "center_y": 29683.107,
+            "original_length": 1000.0,
+            "original_width": 400.0,
+            "placed_height": 400.0,
+            "placed_width": 1000.0,
+            "rotate_angle": 0,
+            "type": "shelf"
+        },
+        "shelf-4": {
+            "center_x": 56448.3095,
+            "center_y": 30583.107,
+            "original_length": 1000.0,
+            "original_width": 400.0,
+            "placed_height": 400.0,
+            "placed_width": 1000.0,
+            "rotate_angle": 0,
+            "type": "shelf"
+        },
+        "shelf-5": {
+            "center_x": 56418.3095,
+            "center_y": 36933.107,
+            "original_length": 1000.0,
+            "original_width": 400.0,
+            "placed_height": 400.0,
+            "placed_width": 1000.0,
+            "rotate_angle": 0,
+            "type": "shelf"
+        }
+    }
+}
